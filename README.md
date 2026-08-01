@@ -2,7 +2,7 @@
 
 A faithful, pixel accurate recreation of the GNOME desktop shell that runs in the browser. It borrows the real Blobs wallpaper, the Cantarell typeface, and the general "everything is a surface that fades, slides, or springs" feel of an actual GNOME session.
 
-Built from scratch with React, TypeScript, Vite, Tailwind, and Framer Motion. State lives in a zustand store. There is no backend; the whole thing is static files.
+Built from scratch with React, TypeScript, Vite, Tailwind, and Framer Motion.
 
 <p align="center">
   <img src=".github/gnome1.png" alt="Shell" width="49%" />
@@ -18,13 +18,7 @@ Built from scratch with React, TypeScript, Vite, Tailwind, and Framer Motion. St
 ```sh
 npm install
 npm run dev
-```
-
-Production build (emits a single self contained `dist/index.html` via Vite's single file plugin):
-
-```sh
 npm run build
-npm run preview
 ```
 
 ## What's there
@@ -45,7 +39,6 @@ npm run preview
 
 Windows can also be snapped by dragging them to a screen edge or corner.
 
-The app list in `Overview.tsx` (`ALL_APPS`) is the whole app catalog; the windows are shells, not real programs. If you want another app, add an entry there.
 
 ## Credits
 
