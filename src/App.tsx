@@ -186,7 +186,7 @@ function App() {
             ? "brightness-[0.7] blur-[10px]"
             : "brightness-100 blur-none",
         )}
-        style={{ backgroundImage: 'url("/bg.svg")' }}
+        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}bg.svg")` }}
         animate={{ opacity: isOverviewOpen || isAppGridOpen ? 1 : 0 }}
         transition={{ duration: 0.3 }}
       />
@@ -199,7 +199,7 @@ function App() {
             ? "brightness-[0.9]"
             : "brightness-100",
         )}
-        style={{ backgroundImage: 'url("/bg.svg")' }}
+        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}bg.svg")` }}
         animate={{
           scale: isOverviewOpen ? 0.7 : 1,
           opacity: isAppGridOpen ? 0 : 1,
