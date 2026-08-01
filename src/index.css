@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   GNOME / Adwaita typography
+   - Cantarell is GNOME's default UI font; Inter backs it up with
+     proper 500/600 weights so text renders with Adwaita's chunky,
+     bold look instead of thin system-ui.
+------------------------------------------------------------------- */
+html,
+body,
+#root {
+  font-family:
+    "Cantarell",
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-weight: 500; /* base text is medium, like Adwaita's UI text */
+}
+
+/* Bolder weight ladder across the whole shell.
+   Unlayered rules override Tailwind's layered utilities. */
+.font-normal {
+  font-weight: 500;
+}
+.font-medium {
+  font-weight: 600;
+}
+.font-semibold {
+  font-weight: 700;
+}
+
+/* Keep strong emphasis truly heavy */
+.font-bold {
+  font-weight: 700;
+}
+.font-extrabold {
+  font-weight: 800;
+}
